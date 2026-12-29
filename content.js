@@ -1471,6 +1471,28 @@ window.SITE = {
    ]
   }
  ],
+ "slidesPhone": [
+  {
+   "image": "images/home-phone/01.jpg",
+   "caption": "Possessions",
+   "venue": "110 x 180 cm. oil and acrylic on canvas. 2024"
+  },
+  {
+   "image": "images/home-phone/02.jpg",
+   "caption": "In Conversation, duo show (2021)",
+   "venue": "bo.lee Gallery, London, UK"
+  },
+  {
+   "image": "images/home-phone/03.jpg",
+   "caption": "The Hour Between Dog and Wolf, solo show (2024)",
+   "venue": "Theo Gallery, Seoul, South Korea"
+  },
+  {
+   "image": "images/home-phone/04.jpg",
+   "caption": "The Hour Between Dog and Wolf, solo show (2024)",
+   "venue": "Theo Gallery, Seoul, South Korea"
+  }
+ ],
  "slides": [
   {
    "image": "images/home/01.jpg",

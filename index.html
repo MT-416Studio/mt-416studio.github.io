@@ -113,8 +113,11 @@ let timer,stopShow=()=>{};
 // The News list shows only "Find out more"; all other links are inside the full news item
 const newsItem=n=>`<article class="item"><a href="#${n.id}" tabindex="-1" aria-hidden="true">${plate(n.image)}</a><div><h3><a href="#${n.id}">${e(n.title)}</a></h3><p>${e(n.kind)}, ${e(n.venue)}</p><p class="soft">${e(n.date)}</p><div class="links"><a class="ext" href="#${n.id}">Find out more</a></div></div></article>`;
 
+// Phones held upright show "slidesPhone" from content.js, everything else shows "slides". Turning the phone swaps the set
+const upright=matchMedia('(max-width:600px) and (orientation:portrait)');
+upright.addEventListener('change',()=>{if($('stage')){clearTimeout(timer);home();wire(main)}});
 function home(){
- const L=S.slides,N=L.length,ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`,PAUSE=ic('M9 6v12M15 6v12'),PLAY=ic('M8 5.5v13l10-6.5z');
+ const L=upright.matches&&S.slidesPhone?.length?S.slidesPhone:S.slides,N=L.length,ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`,PAUSE=ic('M9 6v12M15 6v12'),PLAY=ic('M8 5.5v13l10-6.5z');
  const sl=(s,i)=>`<div class="slide plate" ${i?'':`style="${under(s.image)}"`}>${room(i)}${pick(s.image,s.caption+', '+s.venue,i?'':web(s.image),i?'':'fetchpriority="high"')}</div>`;
  main.innerHTML=`<section aria-roledescription="carousel" aria-label="Slideshow"><div class="stage" id="stage"><div class="track" id="track">${L.map((s,i)=>sl(s,i)).join('')}</div></div><div class="ctl"><button id="sprev" aria-label="Previous slide">${ic('M15 5l-7 7 7 7')}</button><button id="splay"></button><button id="snext" aria-label="Next slide">${ic('M9 5l7 7-7 7')}</button></div></section>`;
  const T=[...$('track').children];let i=0,busy=false,play=true;
