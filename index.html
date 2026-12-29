@@ -48,7 +48,7 @@ main{margin:0;padding:18px 20px 72px;min-height:calc(100vh - 64px)}}
 .side{--top:40px;--room:190px;position:sticky;top:var(--top)}.side>.plate{aspect-ratio:4/5;width:min(100%,max(180px,100vh - var(--room))*var(--r,.8))}
 @media(max-width:860px){.side{--top:82px;--room:210px}}
 .art{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(28px,5vw,72px);align-items:start}.art>.plate{aspect-ratio:4/5;position:sticky;top:40px}
-.art h1{margin-bottom:18px}.meta{margin-bottom:28px}.txt p{white-space:pre-line}.txt hr{border:0;border-top:1px solid var(--line);margin:28px 0}.info{border-top:1px solid var(--line);padding-top:16px;margin-top:28px;font-size:14px}.info p{margin:0 0 6px}
+.art h1{margin-bottom:18px}.meta{margin-bottom:28px}.txt p{white-space:pre-line}.txt h2{margin-bottom:14px;text-align:start}.txt hr{border:0;border-top:1px solid var(--line);margin:28px 0}.info{border-top:1px solid var(--line);padding-top:16px;margin-top:28px;font-size:14px}.info p{margin:0 0 6px}
 .cv{max-width:820px;margin-bottom:52px}.cv h2{margin-bottom:12px}.sec h2{padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:14px}
 .cv div{display:grid;grid-template-columns:120px 1fr;padding:5px 0}.cv p{margin:0}.cv p+p{grid-column:2;font-size:14px;color:var(--soft);padding-top:4px}
 .sec{max-width:860px;margin-bottom:56px}.row>*{display:grid;grid-template-columns:80px 1fr;padding:12px 0}.row p{margin:0;font-size:14px;color:var(--soft)}.row h3+p{margin:0}.row span{color:var(--dusk);font-size:14px;text-decoration:underline;text-underline-offset:4px}
@@ -197,7 +197,7 @@ publications(){const card=p=>`<article${p.whole?' class="whole"':''}><a href="#$
 exhibitions(){main.innerHTML='<h1>Exhibitions</h1><div class="shows">'+S.exhibitions.map(x=>`<a href="#${x.id}">${plate(x.images[0],x.title)}<h2>${e(x.title)}</h2><p>${e(x.kind)}, ${e(x.venue)}</p><p class="soft">${e(x.date)}</p></a>`).join('')+'</div>'},
 news(){const ys=[...new Set(S.news.map(n=>n.year))];main.innerHTML='<h1>News</h1>'+ys.map(y=>`<section class="year"><h2>${y}</h2><div>${S.news.filter(n=>n.year===y).map(newsItem).join('')}</div></section>`).join('')},
 contact(){const c=S.contact;main.innerHTML=`<h1>Contact</h1><form class="cform"><label><span>Name:</span><input type="text" name="name" required autocomplete="name" placeholder="Enter your name"></label><label><span>Email:</span><input type="email" name="email" required autocomplete="email" placeholder="Enter your email address"></label><label class="msg"><span>Message:</span><textarea name="message" required></textarea></label><input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true"><button>Send Email</button><p role="status"></p></form><dl class="contact">${c.email?`<dt>Email:</dt><dd><a class="ext" href="mailto:${e(c.email)}">${e(c.email)}</a></dd>`:''}<dt>Instagram:</dt><dd>${ext('@mircea.teleaga',c.instagram)}</dd></dl>`}};
-const paras=b=>`<div class="txt">${b.map(p=>p==='---'?'<hr>':`<p>${e(p)}</p>`).join('')}</div>`;
+const paras=b=>`<div class="txt">${b.map(p=>p==='---'?'<hr>':p.startsWith('# ')?`<h2>${e(p.slice(2))}</h2>`:`<p>${e(p)}</p>`).join('')}</div>`;
 // A link with "above line" after its address sits right after the text
 const up=l=>l[2]==='above line';
 const story=(n,from=0)=>`${paras(n.body.slice(from).map((p,i)=>i?p:p.trimStart()))}${n.links.some(up)?`<div class="links">${n.links.filter(up).map(l=>ext(...l)).join('')}</div>`:''}${n.info.length?`<div class="info">${n.info.map(p=>`<p>${e(p)}</p>`).join('')}</div>`:''}<div class="links${n.line?' ruled':''}" style="margin-top:16px">${n.links.filter(l=>!up(l)).map(l=>ext(...l)).join('')}`;
@@ -214,9 +214,13 @@ function publication(p){const [top,...more]=p.text.split('\n\n'),b=p.body||S.new
 // "galleryAfter": 1 in content.js puts the gallery after the first paragraph instead
 // Text comes from the exhibition's news item, or from its own "text" (with optional "info" and "links") if it has none
 function exhibition(x){const n=S.news.find(n=>n.show===x.id)||(x.text&&{body:x.text,info:x.info||[],links:x.links||[]}),k=n&&(x.galleryAfter||n.body.length);
+ // "underGallery" (a list of paragraphs) in content.js adds text below the photos, on the exhibition page only; "pdf" puts a link to a PDF right after it, in place of the outside link. "---" is a line, and a paragraph starting with "# " is a heading
+ // "essaysFrom" shows the essays of that publication there, so the text is kept in one place
+ const essays=(S.publications.find(p=>p.id===x.essaysFrom)?.essays||[]).flatMap((s,i)=>[...(i?["---"]:[]),"# "+s.title,s.text,s.author]);
+ const m=n&&{...n,body:[...n.body,...(x.underGallery||[]),...essays],links:x.pdf?[[...x.pdf,'above line']]:n.links};
  main.innerHTML=`<h1 style="margin-bottom:18px">${titled(x)}</h1><p class="meta">${e(x.kind)}<br>${e(x.venue)}<br><span class="soft">${e(x.date)}</span></p>${paras(['---',...(k?n.body.slice(0,k):[])])}`;
  gallery({label:x.title,auto:true,works:x.images.map((s,i)=>({image:s,title:`${x.title}, installation view ${i+1}`,w:3,h:2}))});
- if(k)main.insertAdjacentHTML('beforeend','<div class="rest">'+story(relabel(n,x.linkLabel),k)+'</div></div>');
+ if(k)main.insertAdjacentHTML('beforeend','<div class="rest">'+story(relabel(m,x.linkLabel),k)+'</div></div>');
  main.insertAdjacentHTML('beforeend','<a class="back" href="#exhibitions">Back to Exhibitions</a>')}
 function menu(o){$('head').classList.toggle('open',o);$('menu').ariaExpanded=o;$('menu').textContent=o?'Close':'Menu'}
 $('menu').onclick=()=>menu(!$('head').classList.contains('open'));
