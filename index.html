@@ -186,7 +186,7 @@ function gallery(p){
 addEventListener('keydown',v=>{if(!$('gimg')||v.altKey||v.metaKey||v.ctrlKey)return;if(v.key==='ArrowLeft')step(-1);if(v.key==='ArrowRight')step(1)});
 
 const pages={home,
-bio(){main.innerHTML=`<h1>Mircea Teleagă</h1><p style="margin-bottom:48px">Born 1989, Romania<br>Lives and works in London</p>`+S.bio.map(s=>{let y='';return `<section class="cv"><h2>${e(s.title)}</h2>${s.rows.map(([a,b,n])=>s.title==='Collections'?`<p style="padding:5px 0">${e(b)}</p>`:`<div><span class="soft">${e(a)}</span><p>${e(b)}</p>${n?`<p>${e(n)}</p>`:''}</div>`).join('')}</section>`}).join('')},
+bio(){main.innerHTML=`<h1 class="hid">Bio</h1><p style="margin-bottom:48px">Born 1989, Romania<br>Lives and works in London</p>`+S.bio.map(s=>{let y='';return `<section class="cv"><h2>${e(s.title)}</h2>${s.rows.map(([a,b,n])=>s.title==='Collections'?`<p style="padding:5px 0">${e(b)}</p>`:`<div><span class="soft">${e(a)}</span><p>${e(b)}</p>${n?`<p>${e(n)}</p>`:''}</div>`).join('')}</section>`}).join('')},
 text(){main.innerHTML='<h1>Text</h1>'+S.text.map(s=>`<section class="sec" id="${s.id}-s"><h2>${e(s.title)}</h2>${s.rows.map(([y,t,d,u,label])=>{const c=`<p>${y}</p><div><h3>${e(t)}</h3><p>${e(d)}</p>${u?`<span>${e(label||'Read')}</span>`:''}</div>`;return `<div class="row">${u?`<a href="${e(u)}" target="_blank" rel="noopener">${c}</a>`:`<div>${c}</div>`}</div>`}).join('')}</section>`).join('')},
 publications(){const card=p=>`<article${p.whole?' class="whole"':''}>${plate(p.image,p.title)}<h2>${e(p.title)}</h2><p>${p.year?e(p.year)+'<br>':''}${e(p.text)}</p>${ext(p.linkLabel,p.link)}</article>`,set=l=>'<div class="books">'+l.map(card).join('')+'</div>',P=S.publications;
  // "first": true in content.js puts a publication above the line
