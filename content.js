@@ -1648,6 +1648,11 @@ window.SITE = {
  "publications": [
   {
    "id": "pub-anomie-review-4",
+   "body": [
+    "Anomie Publishing is an international publishing house for the arts based in the UK dedicated to enabling quality arts books – especially small and medium print-run titles – to reach the book trade.",
+    "Anomie works in partnership with public and commercial galleries, museums, arts organisations, agencies, academic institutions, charities, collectors, established artist studios and private clients to publish or co-publish books.",
+    "Anomie Publishing was established by Matt Price, who has worked in arts publishing since the turn of the millennium, collaborating with publishers including Phaidon, Rizzoli, Hatje Cantz, Walther Koenig, Thames & Hudson and Tate Publishing."
+   ],
    "title": "The Anomie Review of Contemporary British Painting 4",
    "first": true,
    "year": "2027",
