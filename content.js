@@ -1701,6 +1701,7 @@ window.SITE = {
    "text": "Exhibition catalogue published by SPACE K on the occasion of the exhibition ‘Romanian Eyes’ at SPACE K, Gwacheon, South Korea",
    "link": "https://www.spacek.co.kr/concert/view.do?eco_idx=190",
    "linkLabel": "Find out more",
+   "pageLabel": "SPACE K",
    "image": "images/publications/romanian-eyes.jpg"
   },
   {
@@ -1710,7 +1711,8 @@ window.SITE = {
    "year": "2026",
    "text": "Published by Soho House, London, UK.",
    "link": "https://www.sohohome.com/products/soho-art-house",
-   "linkLabel": "Available here",
+   "linkLabel": "Find out more",
+   "pageLabel": "Available here",
    "image": "images/publications/soho-art-house.jpg"
   },
   {
@@ -1722,7 +1724,7 @@ window.SITE = {
    "whole": true,
    "year": "2021",
    "text": "Published by the Sarabande Lee Alexander McQueen Foundation and G.F. Smith",
-   "link": "https://sarabandefoundation.org/blogs/news/sarabande-foundation-making-of-bound?_pos=2&_sid=4e6f83d75&_ss=r",
+   "link": "",
    "linkLabel": "Find out more",
    "image": "images/publications/bound.jpg"
   },
@@ -1743,7 +1745,8 @@ window.SITE = {
    "year": "2018",
    "text": "Rachel Garrahan, 2 April 2018",
    "link": "https://mobile.nytimes.com/2018/04/02/style/alexander-mcqueen-sarabande-foundation-london.html",
-   "linkLabel": "Read full text here",
+   "linkLabel": "Find out more",
+   "pageLabel": "Read full text on The New York Times",
    "image": "images/news/alexander-mcqueens-legacy.jpg"
   },
   {
@@ -1753,7 +1756,8 @@ window.SITE = {
    "year": "2018",
    "text": "Emily Steer, 13 August 2018",
    "link": "https://elephant.art/mircea-teleaga-angst-sci-fi-landscapes/",
-   "linkLabel": "Read full interview here",
+   "linkLabel": "Find out more",
+   "pageLabel": "Read full interview on Elephant magazine",
    "image": "images/news/angst-sci-fi-landscapes.jpg"
   }
  ],
