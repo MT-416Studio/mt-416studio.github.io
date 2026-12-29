@@ -590,7 +590,7 @@ window.SITE = {
     ],
     [
      "2018",
-     "Romanian Eyes, Space K, Gwacheon, South Korea"
+     "Romanian Eyes, SPACE K, Gwacheon, South Korea"
     ],
     [
      "2016",
@@ -652,7 +652,7 @@ window.SITE = {
     ],
     [
      "2024",
-     "Space K ArtLab Residency, Gwacheon, South Korea"
+     "SPACE K ArtLab Residency, Gwacheon, South Korea"
     ],
     [
      "2023",
@@ -1105,9 +1105,9 @@ window.SITE = {
   },
   {
    "id": "news-angst-sci-fi-landscapes",
-   "title": "Mircea Teleagă on Angst and Sci-Fi Landscapes",
+   "title": "Elephant: Mircea Teleagă on Angst and Sci-Fi Landscapes",
    "kind": "Interview",
-   "venue": "Emily Steer, Elephant Art",
+   "venue": "Emily Steer",
    "date": "13 August 2018",
    "year": 2018,
    "body": [
@@ -1127,18 +1127,18 @@ window.SITE = {
   },
   {
    "id": "news-romanian-eyes",
-   "linkLabel": "Space K",
+   "linkLabel": "SPACE K",
    "title": "Romanian Eyes",
    "kind": "Group exhibition",
-   "venue": "Space K, Gwacheon, South Korea",
+   "venue": "SPACE K, Gwacheon, South Korea",
    "date": "9 July – 31 August 2018",
    "year": 2018,
    "body": [
     "SPACE K is celebrating its seventh anniversary with a special exhibition of four young artists: Marius Bercea, Vlad Olariu, Leonardo Silaghi and Mircea Teleagă. Held as an extension of the Kolon Summer Art Festival, it brings together artists shaped by a unique cultural and political landscape. Their work reflects on how the past has shaped the present, seen through the lens of their native Romania. Featuring 16 works, the exhibition offers an opportunity to discover young Romanian artists and a glimpse into the contemporary art scene of Eastern Europe.",
-    "Space K is a non-profit art space founded by Korea’s Kolon Group. Established in Gwacheon in 2011, it aims to support emerging artists and introduce new artists to Korea, while making contemporary art accessible to the local community."
+    "SPACE K is a non-profit art space founded by Korea’s Kolon Group. Established in Gwacheon in 2011, it aims to support emerging artists and introduce new artists to Korea, while making contemporary art accessible to the local community."
    ],
    "info": [
-    "Space K, 1st floor, Kolon Tower, 11 Kolon-ro, Gwacheon-si, Gyeonggi-do, South Korea",
+    "SPACE K, 1st floor, Kolon Tower, 11 Kolon-ro, Gwacheon-si, Gyeonggi-do, South Korea",
     "Monday to Friday 10am–6pm"
    ],
    "links": [
@@ -1177,9 +1177,9 @@ window.SITE = {
   },
   {
    "id": "news-alexander-mcqueens-legacy",
-   "title": "Alexander McQueen’s Legacy",
+   "title": "The New York Times: Alexander McQueen’s Legacy",
    "kind": "Feature",
-   "venue": "Rachel Garrahan, The New York Times",
+   "venue": "Rachel Garrahan",
    "date": "2 April 2018",
    "year": 2018,
    "body": [
@@ -1197,9 +1197,9 @@ window.SITE = {
   },
   {
    "id": "news-financial-times",
-   "title": "Sarabande Foundation",
+   "title": "Financial Times: Sarabande Foundation",
    "kind": "Feature",
-   "venue": "Financial Times Weekend Issue",
+   "venue": "Weekend Issue",
    "date": "10 – 11 February 2018",
    "year": 2018,
    "body": [
@@ -1411,11 +1411,11 @@ window.SITE = {
   },
   {
    "id": "show-romanian-eyes",
-   "linkLabel": "Space K",
+   "linkLabel": "SPACE K",
    "titleLink": "https://www.spacek.co.kr/concert/view.do?eco_idx=190",
    "title": "Romanian Eyes",
    "kind": "Group exhibition",
-   "venue": "Space K, Gwacheon, South Korea",
+   "venue": "SPACE K, Gwacheon, South Korea",
    "date": "9 July – 31 August 2018",
    "images": [
     "images/exhibitions/romanian-eyes/01.jpg",
@@ -1604,8 +1604,8 @@ window.SITE = {
     ],
     [
      "2018",
-     "Mircea Teleagă on Angst and Sci-Fi Landscapes",
-     "Emily Steer, Elephant Art, 13 August 2018",
+     "Elephant: Mircea Teleagă on Angst and Sci-Fi Landscapes",
+     "Emily Steer, 13 August 2018",
      "https://elephant.art/mircea-teleaga-angst-sci-fi-landscapes/",
      "Read full interview here"
     ]
@@ -1631,14 +1631,14 @@ window.SITE = {
     ],
     [
      "2018",
-     "Sarabande Foundation",
-     "Financial Times Weekend Issue, 10 – 11 February 2018",
+     "Financial Times: Sarabande Foundation",
+     "Weekend Issue, 10 – 11 February 2018",
      ""
     ],
     [
      "2018",
-     "Alexander McQueen’s Legacy",
-     "Rachel Garrahan, The New York Times, 2 April 2018",
+     "The New York Times: Alexander McQueen’s Legacy",
+     "Rachel Garrahan, 2 April 2018",
      "https://mobile.nytimes.com/2018/04/02/style/alexander-mcqueen-sarabande-foundation-london.html",
      "Read full text here"
     ]
@@ -1647,69 +1647,111 @@ window.SITE = {
  ],
  "publications": [
   {
+   "id": "pub-anomie-review-4",
    "title": "The Anomie Review of Contemporary British Painting 4",
    "first": true,
    "year": "2027",
-   "text": "Edited by Anneka French, introduction by Matt Price. Published by Anomie Publishing. Forthcoming, March 2027",
+   "text": "Edited by Anneka French, introduction by Matt Price. Published by Anomie Publishing.\n\nForthcoming, March 2027",
    "link": "",
    "linkLabel": "",
    "image": "images/publications/brit-paint-4.jpg"
   },
   {
+   "id": "pub-presence",
+   "body": [
+    "‘Presence’ documents Mircea Teleagă’s second solo exhibition at the Sarabande Foundation in London, held under the same title in 2018. Curated by William Davie, the exhibition marked the second year of Teleagă’s residency with the foundation. Across seventeen paintings, the artist explores his relationship with landscapes and borders, particularly in the context of his native Romania. His commitment to the materiality of paint, a central element of his practice, is also evident in this body of work."
+   ],
+   "download": ["Read the catalogue text below or ", "download it here"],
+   "essays": [
+    {
+     "title": "Gravity",
+     "author": "Justin Mortimer",
+     "text": "Gravity is very present in the work of Mircea Teleagă. In previous works, the thick strata of paint layered over multiple revisions (testament to the hard-won fight), are now giving way to a lightness of touch and a confidence in the possibilities of liquid paint. In these latest works, paint is now removed and dissolved as much as it is applied. Thinners are poured and dribbled down the canvases in limpid veils that bring a coherence to the painted surface and an enigma to the resultant image. Teleagă seems to be negotiating a language that is both a riddle and a clarification. Some of the most successful passages in his recent work for me are when, with a throw of white spirit, a sky can suddenly tear through a painting - that magic moment when streaky, granular paint becomes visual depth, a hologram almost. With these new silvery lead-blue and black colours, perhaps emblematic of some half-remembered memory, Teleagă is allowing recognisable tropes to inhabit his previous more spatially synthetic world. Where once there were planar slabs of thick opaque paint, a code for perspectival depth or of deliberate obfuscation, there are now recognisable tree lines, paths and telephone poles. But, as a painter who straddles that netherworld between abstraction and figuration, Teleagă isn’t going to be settling for plain old representational landscape painting. Something cryptic is happening instead. Ominous angular forms and harsh foreboding shapes have appeared as if overnight in some forgotten village and have become alien totems in an ambiguous, silvery morning light. They are both psychologically embedded in this foreboding world and yet pictorially collide. They are a natty solution to those more muscular interactions of paint seen in his earlier work: they bring that counterpoint, that abstract visual quarrel that pushes through the viewer’s (often passive) acceptance of illusionistic painting and make you reappraise the painting all over again."
+    },
+    {
+     "title": "The End of the World... but the Beginning of Another…",
+     "author": "Jane Neal",
+     "text": "I visited Mircea Teleagă during a recent cold snap. It was grey and wintry outside, and my friend and I were grateful for the well-heated building and the red glow of the lights in the bar that also served as an ante room to the large exhibition space next door. On the walls in this room hung a series of paintings by Teleagă which, given the arctic conditions, courtesy of the ‘Beast from the East’, seemed entirely apt for the context that afternoon. The large and midscale works were extremely well-executed, Teleagă’s hand was confident and the surfaces were lively - painterly in parts, more washy and faster in others. As I began to look at Teleagă’s subjects, I thought: ‘They appear to be depicting the end of something ...but also the beginning of something else, but what exactly?’. All the works were essentially landscapes, yet there was a sense that these spaces were neither fully countryside scenes, nor were they urban vistas. Instead they appeared to be witnesses to the boundaries between where the city gives way to the countryside, or where the countryside has been invaded by the city. Telegraph poles and pylons have become the companions of trees, and the deliberately reduced palettes, sometimes monochromatic, offer studies in the limits of viridian green combined with white and black, or cadmium reds muted and transmuted into corporeal pink, and reflect the binary opposition of urban and rural life. The atmosphere of Teleagă’s paintings, at once romantic and dystopian, reinforces the impression that these were visions of the end of one world but also hinted at the beginning of another - one that was hopeful and even accompanied by its own iconography. The strange geometric shapes, often centrally positioned, seemed to me to serve as proxies for figures, buildings or natural forms. They were also reminiscent of Brâncuşi’s iconic ‘Eternal Column’, one of the Romanian sculptor’s most famous works. Perhaps it’s not surprising that Teleagă, as a Romanian artist, should reference the best-known artist from his country, but if it was an influence on his practice, it was apparently an unconscious one. Teleagă has been away from his native country for some time now, but there still appears to be a tie to Romania in his works. Predominantly rural until Ceauşescu introduced his enforced urbanisation project (which was linked to the Stalinist notion of the five year plan and the mass social experiment designed to create a ‘new man’ out of every worker), Romania underwent rapid urbanisation in the 1960s and 1970s which saw vast swathes of people being uprooted from their rural homes to cities, or to the peripheries of cities where instead of the familiarity of their one or two story homes, they suddenly found themselves amidst row upon row of alien grey tower blocks. A young man, still in his 20s, Teleagă is of course too young to have experienced communism, or Ceauşescu’s regime, but the evidence of the dictator’s social and urban experiments is still tangible throughout Romania. Many cities and towns remain ringed by tower blocks and now defunct factories, so the ghost of this period hovers still. About ten years ago, the Romanian art critic, Mihnea Mircan described his generation of Romanian artists (then aged 25-35), as ‘allergic to Utopia’, because they had grown up under communism, witnessed its disintegration and also the disappointment of corruption at work throughout the new political system, after the revolution. Teleagă’s generation is not so much allergic, as accepting. But with this comes a trickle, even a spring of hope. For just as the city once invaded the countryside, so in Teleagă’s paintings the countryside is again gaining ground. Trees are closing in on buildings, urbanisation is giving way to urban landscaping. It is again the end of one world, but the beginning of another."
+    },
+    {
+     "title": "Presence",
+     "author": "Caroline Walker",
+     "text": "Since I first encountered Mircea Teleagă’s paintings in 2013, I’ve enjoyed watching his work shift back and forth from representation to abstraction and the many stages in between. Every time I visit his studio the work seems to be taking a new turn or following a different branch of a much wider investigation, but what has been a constant in his painting throughout is the subject of paint itself and his obvious fascination with its possibilities. As a painter myself, it’s Mircea’s understanding of and sensitivity with paint that draws me in. Although his paintings often verge on the entirely abstract, it is landscape, whether real or imaginary, that is the starting point. They are definitely not typical landscapes though, not least because of his choice more often than not to opt for a portrait format, which somehow adds to a sense of ‘presence’ which pervades the paintings. By ‘presence’ I mean our own suggested position in these unnamed environs as we come upon a clearing in the vegetation or round the corner of a road, and also the presence of the cipher-like structures which occupy the central position in the paintings: a tree, a pylon, a signal post, and a recurring, hovering diamond motif all suggest presences which could be regarded as the subject of an ominous portrait. There’s a distinct sense of entropy in Mircea’s landscapes, which appear as disregarded or abandoned places with some unspecified former function that has been long forgotten. Their gradual return to nature seems to happen almost through the process of his painting them. An image is teased out then obliterated by a later layer or dissolved by a wash of turps. The image reasserts itself but is continuously negated by another action within the painting, as marks which simultaneously suggest recognisable forms in the landscape, fall back in to abstraction through a series of instinctive brush marks, washes and deletions. There is a seductive fluidity in his use of paint in both the highly-modelled, dense, buttery little paintings and the large, open, thinly applied monochrome works. These opposing languages conflate together in his more built up works where, on viewing the finished painting, it’s difficult to tell which mark came when and how a suggested struggle has resulted in something which has such confidence and clarity. Despite Mircea’s range of different strategies for evoking light and space, there is a consistency in the mark making and touch throughout which connects one to another. Mircea’s knowledge of pigments and his experimental approach to them shines through in his paintings. Although much of this recent body of work appears, on first inspection, almost entirely devoid of colour, it becomes clear on further investigation that this limited palette is very specific and highly considered. One of the things I enjoy so much about visiting his studio is the sharing of paint recommendations and discussion about different recipes to achieve odd colours, which has recently revolved around variations of pink. On my most recent visit to the studio we discussed the variants of combining cadmium red, black and white in two different paintings. In each, this combination was being used to describe the sky: one was a soft pink suggestive of the onset of dusk and the other contained a little more red, lending it a much ‘hotter’ tinge evocative of a sky thick with pollution in a painting which already had a close, claustrophobic atmosphere. This is a painter that understands the subtle changes in tone and colour that can transform how we as viewers approach a painting and understand its subject. Whether the landscapes that emerge through the paint are real or imagined is irrelevant, as their specificity is not the subject here. Mircea creates eerie, unplaceable yet vaguely familiar spaces which are not inviting for the promise of what the spaces themselves hold, but for the seduction of the paint which takes us there. It is this space in painting and the inextricable connection between what is painted and how it is painted which is the real subject of Mircea’s investigations. His clear enjoyment of the capacity of paint to evoke texture, material, light and volume through little more than a few marks are what makes me want to continually visit these nowhere places he conjures up."
+    },
+    {
+     "title": "Foreword",
+     "author": "Sarabande",
+     "text": "In 2014 Mircea Teleagă was awarded the first Sarabande Scholarship to study at the Slade School of Fine Art, London, by artist Dinos Chapman. The foundation was established by Lee Alexander McQueen and the scholarship was set up to provide career support, subsidised studio spaces and opportunities for artists and designers who are creatively fearless. Since joining the Sarabande Studios, Teleagă’s abilities as a painter have grown exponentially and as a result, he has created a diverse and extensive body of work. The studios have been a place where his work and ideas have crystallized since graduating from the Slade School of Fine Art in 2016. A vital part of the community of artists, designers, jewellers and milliners in residence at Sarabande, Teleagă has taken part in numerous exhibitions and projects at the foundation, culminating with ‘Presence’ (April - May 2018), organized in conjunction with William Davie. ‘Presence’ contained a mix of small and large-scale oil paintings produced throughout his time in the studios that evidenced Teleagă’s different ways of thinking in relation to painting. The earlier works act like premonitions and underline Teleagă’s interest in revisiting and questioning certain motifs, colours and techniques in applying paint to canvas."
+    }
+   ],
    "title": "Presence",
    "first": true,
    "year": "2018",
-   "text": "Exhibition catalogue, London, UK. Text by Jane Neal, Justin Mortimer and Caroline Walker",
+   "text": "Exhibition catalogue, Sarabande, London, UK.\nText by Jane Neal, Justin Mortimer and Caroline Walker",
    "link": "texts/presence-text.pdf",
    "linkLabel": "Read full text here",
    "image": "images/publications/presence.jpg"
   },
   {
+   "id": "pub-romanian-eyes",
+   "textFrom": "news-romanian-eyes",
    "title": "Romanian Eyes",
    "first": true,
    "year": "2018",
-   "text": "Exhibition catalogue, Kolon, Gwacheon, South Korea",
+   "text": "Exhibition catalogue published by SPACE K on the occasion of the exhibition ‘Romanian Eyes’ at SPACE K, Gwacheon, South Korea",
    "link": "https://www.spacek.co.kr/concert/view.do?eco_idx=190",
    "linkLabel": "Find out more",
    "image": "images/publications/romanian-eyes.jpg"
   },
   {
+   "id": "pub-soho-art-house",
    "title": "Soho Art House",
+   "textFrom": "news-soho-art-house",
    "year": "2026",
-   "text": "Published by Soho House, London",
+   "text": "Published by Soho House, London, UK.",
    "link": "https://www.sohohome.com/products/soho-art-house",
    "linkLabel": "Available here",
    "image": "images/publications/soho-art-house.jpg"
   },
   {
+   "id": "pub-bound",
+   "body": [
+    "Bound is a limited-edition art book released by the Sarabande Foundation in December 2021. Closer to a collection of small artworks than a conventional book, it brings together thirty-six artists supported by the foundation, working across fashion, jewellery, photography, film and painting. Each of the 100 numbered copies is bound by hand and wrapped in embroidered linen, and contains two handmade originals, allocated at random."
+   ],
    "title": "Bound",
    "whole": true,
    "year": "2021",
-   "text": "Limited edition of 100 books, published by the Sarabande Lee Alexander McQueen Foundation in collaboration with G.F. Smith",
+   "text": "Published by the Sarabande Lee Alexander McQueen Foundation and G.F. Smith",
    "link": "https://sarabandefoundation.org/blogs/news/sarabande-foundation-making-of-bound?_pos=2&_sid=4e6f83d75&_ss=r",
    "linkLabel": "Find out more",
    "image": "images/publications/bound.jpg"
   },
   {
-   "title": "Sarabande Foundation",
+   "id": "pub-financial-times",
+   "title": "Financial Times: Sarabande Foundation",
+   "textFrom": "news-financial-times",
    "year": "2018",
-   "text": "Financial Times Weekend Issue, 10 – 11 February 2018",
+   "text": "Weekend Issue, 10 – 11 February 2018",
    "link": "",
    "linkLabel": "",
    "image": "images/news/financial-times.jpg"
   },
   {
-   "title": "Alexander McQueen’s Legacy",
+   "id": "pub-alexander-mcqueens-legacy",
+   "title": "The New York Times: Alexander McQueen’s Legacy",
+   "textFrom": "news-alexander-mcqueens-legacy",
    "year": "2018",
-   "text": "Rachel Garrahan, The New York Times, 2 April 2018",
+   "text": "Rachel Garrahan, 2 April 2018",
    "link": "https://mobile.nytimes.com/2018/04/02/style/alexander-mcqueen-sarabande-foundation-london.html",
    "linkLabel": "Read full text here",
    "image": "images/news/alexander-mcqueens-legacy.jpg"
   },
   {
-   "title": "Mircea Teleagă on Angst and Sci-Fi Landscapes",
+   "id": "pub-angst-sci-fi-landscapes",
+   "title": "Elephant: Mircea Teleagă on Angst and Sci-Fi Landscapes",
+   "textFrom": "news-angst-sci-fi-landscapes",
    "year": "2018",
-   "text": "Emily Steer, Elephant Art, 13 August 2018",
+   "text": "Emily Steer, 13 August 2018",
    "link": "https://elephant.art/mircea-teleaga-angst-sci-fi-landscapes/",
    "linkLabel": "Read full interview here",
    "image": "images/news/angst-sci-fi-landscapes.jpg"
